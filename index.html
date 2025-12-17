@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/STYLEBLOG.CSS">
+  <title>Blog Interativo</title>
+</head>
+<body>
+  <header>
+    <h1>Blog Interativo</h1>
+    <p>Informe dois números para calcular os resultados!</p>
+    <Button id="temaBtn" onclick="MudarTema()">Mudar Tema</Button>
+  </header>
+
+  <div class="container">
+    <form id="form-box">
+      <label for="num1">Número 1:</label>
+      <input type="text" id="num1" placeholder="Digite o 1º número" required>
+
+      <label for="num2">Número 2:</label>
+      <input type="text" id="num2" placeholder="Digite o 2º número" required>
+
+      <button type="button" id="calcular">Calcular</button>
+    </form>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Tabuada de Multiplicação</h3>
+        <p id="tabuada">Aguardando entrada...</p>
+      </div>
+
+      <div class="card">
+        <h3>Fatorial do Número 1</h3>
+        <p id="fatorial">Aguardando entrada...</p>
+      </div>
+
+      <div class="card">
+        <h3>Par ou Ímpar</h3>
+        <p id="PAIMP">Aguardando entrada...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../JS/blog.js"></script>
+</body>
+</html>

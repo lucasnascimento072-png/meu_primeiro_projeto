@@ -1,0 +1,143 @@
+:root{
+    --bg-color: #d4bfaa;        
+    --text-color: #555;        
+    --primary-color: #705846;  
+    --card-bg: #ffffff;        
+    --boder-color: #ccc;        
+    --button-color: #a27858;    
+    --button-hover: #d6bd9b;    
+    --title-color: #825a3c;    
+}
+
+body.dark-mode{
+    --bg-color: #181418;        
+    --text-color: #ffff;
+    --primary-color: #a93134;   
+    --card-bg: #6a1b20;
+    --boder-color: #ffffff;     
+    --button-color: #5c050b;    
+    --button-hover: #3a1016;    
+    --title-color: #ffffff;     
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/*CABEÇALHO*/
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+/*FORMULÁRIO*/
+#form-box {
+    background-color: var(--card-bg);
+    padding: 25px 35px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: left;
+}
+
+#form-box label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    color: var(--text-color);
+}
+
+#form-box input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid var(--boder-color);
+    border-radius: 5px;
+}
+
+
+#form-box button  {
+    width: 100%;
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#form-box button:hover {
+    background-color: var(--button-hover);
+}
+
+#temaBtn{
+     background-color: var(--button-hover);
+     border: 15px  var(--button-hover);
+     color: var(--text-color);
+     padding: 6px 12px;
+     border-radius: 500;
+     cursor:pointer ;
+     font-weight: 500;
+     transition: all 0.3s;
+}
+
+#temaBtn:hover {
+background-color: var(--title-color);
+color: #fff;
+}
+
+/*CARDS*/
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 20px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--title-color);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--text-color);
+    font-size: 15px;
+}
